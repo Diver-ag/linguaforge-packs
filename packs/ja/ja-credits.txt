@@ -1,0 +1,12 @@
+LinguaForge language pack: ja (Japanese)
+
+Dictionary: JMdict, via the jmdict-simplified project (https://github.com/scriptin/jmdict-simplified).
+  This package uses the JMdict/EDICT dictionary files. These files are the property of the Electronic Dictionary Research
+  and Development Group (EDRDG) and are used in conformance with the Group's licence: https://www.edrdg.org/edrdg/licence.html
+  Licence: Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0).
+Example sentences: Tatoeba (https://tatoeba.org), contributors listed there. Licence: CC BY 2.0 FR, via the JMdict examples file.
+Kanji JLPT levels: OpenJLPT lists (unofficial community lists derived from Jonathan Waller's JLPT resources). Licence: CC BY-SA 4.0.
+Word frequency: Jiten frequency dictionaries (https://jiten.moe). Licence: CC BY-SA 4.0. Trimmed to the most frequent words.
+
+This pack is a derived work and is shared under the same share-alike licence.
+JLPT levels are unofficial: the JLPT does not publish official word or kanji lists.
